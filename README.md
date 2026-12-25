@@ -24,7 +24,7 @@ Asked how it's running, Copilot inspects its own launcher on-device (Android 17,
 No root, no proot, no module — DNS works immediately.
 
 ## Requirements
-- Termux on **aarch64 / arm64**
+- Termux on **aarch64 / arm64** from [F-Droid](https://f-droid.org/packages/com.termux/) or [GitHub](https://github.com/termux/termux-app/releases). The Google Play version doesn't work yet: its package source has no glibc
 - Internet on first run, and a **GitHub Copilot subscription**
 
 ## Install
